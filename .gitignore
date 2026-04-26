@@ -1,0 +1,9 @@
+# Sensitive database connection
+db.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP/Composer files (if applicable)
+vendor/
